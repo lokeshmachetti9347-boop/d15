@@ -6,6 +6,6 @@ if n > 1:
             print("Not Prime")
             break
     else:
-        print("Prime")
+        print(" it is aPrime")
 else:
-    print("Not Prime")
+    print(" it is Not Prime")
